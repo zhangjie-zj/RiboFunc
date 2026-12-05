@@ -21,16 +21,24 @@ jobs:
         with:
           persist-credentials: false
       - name: Build bundle from locked archives
-        run: python3 conda/offline-linux-64/build_bundle.py conda/offline-linux-64/bundle
+        run: |
+          stage="$RUNNER_TEMP/ribofunc-offline"
+          python3 conda/offline-linux-64/build_bundle.py "$stage/bundle"
+          cp conda/offline-linux-64/install.sh "$stage/install.sh"
       - name: Verify installation and inference with network isolated
         run: |
           prefix="$RUNNER_TEMP/ribofunc-verify"
-          sudo unshare --net -- bash conda/offline-linux-64/install.sh "$prefix"
+          installer="$RUNNER_TEMP/ribofunc-offline/install.sh"
+          if [[ -f conda/offline-linux-64/bundle/parts.sha256 ]]; then
+            cmp conda/offline-linux-64/bundle/parts.sha256 "$RUNNER_TEMP/ribofunc-offline/bundle/parts.sha256"
+            installer=conda/offline-linux-64/install.sh
+          fi
+          sudo unshare --net -- bash "$installer" "$prefix"
           sudo unshare --net -- "$prefix/bin/ribofunc-v0" verify
           sudo unshare --net -- "$prefix/bin/ribofunc-v0" self-test --output-dir "$RUNNER_TEMP/ribofunc-selftest"
       - uses: actions/upload-artifact@v4
         with:
           name: ribofunc-offline-linux-64
-          path: conda/offline-linux-64/bundle/
+          path: ${{ runner.temp }}/ribofunc-offline/bundle/
           compression-level: 0
           if-no-files-found: error
