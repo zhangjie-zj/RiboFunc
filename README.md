@@ -6,20 +6,28 @@
 软件包不包含真实16S序列、原始训练/验证/测试数据、KO训练标签、预测缓存或优化器状态。
 self-test使用程序生成的合成序列；模型卡和KO清单属于模型元数据。
 
-## 安装
+## Linux 离线安装
 
-通过 GitHub 上的 Conda channel 创建独立环境：
+在可以访问 GitHub 的机器上获取完整仓库：
 
 ```bash
-conda create -n ribofunc-v0 --override-channels -c https://raw.githubusercontent.com/zhangjie-zj/RiboFunc/main/conda/channel -c conda-forge ribofunc-v0=0.0.0
-conda activate ribofunc-v0
-ribofunc-v0 verify
-ribofunc-v0 self-test --output-dir selftest_run01
+git clone --depth 1 https://github.com/zhangjie-zj/RiboFunc.git
 ```
 
-Conda 包内含冻结的 SH2 模型，默认使用当前环境的 `share/ribofunc-v0/model_bundle`。
-`--model` 可指定其它模型目录。Conda 从 conda-forge 安装 Python 3.12、NumPy 2.5.5 和 CPU 版 PyTorch 2.6.0。
-从本仓库下载或克隆后，也可将上述 GitHub channel URL 换成 `./conda/channel`。
+如果服务器无法访问 GitHub，把整个 `RiboFunc` 目录复制到服务器，保留
+`conda/offline-linux-64/bundle/` 里的全部文件。
+在 Linux x86-64（glibc 2.28 或更新）上进入仓库后执行：
+
+```bash
+cd RiboFunc
+bash conda/offline-linux-64/install.sh
+"$HOME/.local/ribofunc-v0/bin/ribofunc-v0" verify
+"$HOME/.local/ribofunc-v0/bin/ribofunc-v0" self-test --output-dir selftest_run01
+```
+
+仓库包含 Micromamba、Python 3.12、NumPy 2.5.5、CPU 版 PyTorch 2.6.0、其他 Conda 依赖和冻结的 SH2 模型。
+安装脚本校验归档的 SHA-256，然后从本地文件安装。默认目录为 `$HOME/.local/ribofunc-v0`，
+也可在安装脚本后传入其它尚不存在的目录。合成自测需要一个尚不存在的输出目录。
 
 ### 从源码安装
 
@@ -33,7 +41,7 @@ ribofunc-v0 verify --model model_bundle
 ## 预测
 
 ```bash
-ribofunc-v0 predict --fasta your_16s.fasta --output-dir predictions/run01 --threads 2 --batch-size 4 --top-k 50
+"$HOME/.local/ribofunc-v0/bin/ribofunc-v0" predict --fasta your_16s.fasta --output-dir predictions/run01 --threads 2 --batch-size 4 --top-k 50
 ```
 
 从源码安装时，请传入模型目录：
