@@ -1,0 +1,26 @@
+{
+  "info": {
+    "subdir": "noarch"
+  },
+  "packages": {},
+  "packages.conda": {
+    "ribofunc-v0-0.0.0-0.conda": {
+      "build": "0",
+      "build_number": 0,
+      "depends": [
+        "python >=3.12,<3.13",
+        "numpy ==2.5.5",
+        "pytorch 2.6.0 cpu*"
+      ],
+      "md5": "4640ef016aab8ae7f45e5d5b7245e72d",
+      "name": "ribofunc-v0",
+      "noarch": "python",
+      "sha256": "6a8051f7d568dfd394e1fa7b2ccc2041d4ffe9d8cf96295381f3e5635f90a5e8",
+      "size": 2880292,
+      "subdir": "noarch",
+      "version": "0.0.0"
+    }
+  },
+  "removed": [],
+  "repodata_version": 1
+}

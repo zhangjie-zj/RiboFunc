@@ -1,0 +1,26 @@
+{
+  "engine": "SH2",
+  "scope": "research_trial",
+  "training_assemblies": 17265,
+  "validation_assemblies": 1870,
+  "historical_test_assemblies": 1492,
+  "historical_sh2_test_metrics": {
+    "macro_ap": 0.5506949613339085,
+    "micro_ap": 0.8957249077749866,
+    "micro_ap_unavailable_reason": null,
+    "brier": 0.044685829102205296,
+    "macro_eligible_kos": 8523,
+    "macro_excluded_kos": 546,
+    "kos_without_positive": 546,
+    "kos_without_negative": 0
+  },
+  "historical_test_report_sha256": "e959c199d817fd00dfc166023e7a98f3db6de615c498d6496d71b43400437bb4",
+  "limitations": [
+    "Weak-negative labels, one SH2 seed; no significance or new external generalization claim.",
+    "Genus isolation is verified for known taxa; assemblies missing genus metadata remain a limitation.",
+    "Primary test macro AP excludes unsupported test KOs; compare validation/test on the common-KO diagnostic to avoid target-set confounding.",
+    "Main benchmark used within-assembly aggregation; single-sequence deployment accuracy is not established by that score."
+  ],
+  "model_parameters": 761373,
+  "real_sequence_data_in_package": false
+}

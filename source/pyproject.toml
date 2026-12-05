@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ribofunc-sh2"
+version = "0.0.0"
+description = "Frozen SH2-only 16S to 9069 KO research inference"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = ["torch==2.6.0", "numpy==2.5.5"]
+
+[project.scripts]
+ribofunc-v0 = "ribofunc_sh2.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools]
+license-files = ["NOTICE.md", "licenses/*.txt"]
