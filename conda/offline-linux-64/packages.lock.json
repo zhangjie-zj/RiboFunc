@@ -1,0 +1,372 @@
+{
+  "target": "linux-64",
+  "glibc_min": "2.28",
+  "micromamba": {
+    "filename": "micromamba-2.10.0-0.tar.bz2",
+    "subdir": "linux-64",
+    "sha256": "9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b",
+    "size": 7317886
+  },
+  "packages": [
+    {
+      "filename": "ca-certificates-2026.11.20-hbd8a1cb_0.conda",
+      "subdir": "noarch",
+      "sha256": "8c104262bf331b14478e36c6cedd63b558d4b7ff96f218742a91878353edeed1",
+      "size": 123617
+    },
+    {
+      "filename": "libzlib-1.3.2-hc0fcb76_4.conda",
+      "subdir": "linux-64",
+      "sha256": "0b0ff174da9faea7d76cbb844cc6bc566a1bb2ab7a03d1d4d2959ea984d247c3",
+      "size": 64244
+    },
+    {
+      "filename": "llvm-openmp-23.1.7-h7148c6a_0.conda",
+      "subdir": "linux-64",
+      "sha256": "eb16b57f96ad8c32cdc40bf0959d4d4ead452aacab83dde3c71068dee8ae8e5b",
+      "size": 6110944
+    },
+    {
+      "filename": "nomkl-1.0-h5ca1d4c_0.tar.bz2",
+      "subdir": "noarch",
+      "sha256": "d38542a151a90417065c1a234866f97fd1ea82a81de75ecb725955ab78f88b4b",
+      "size": 3843
+    },
+    {
+      "filename": "python_abi-3.12-9_cp312.conda",
+      "subdir": "noarch",
+      "sha256": "ee9c2922e07afc85fc82d5fa82c9ac2c79da3be3283a5e17bf2f2ae38dbd02fb",
+      "size": 6751
+    },
+    {
+      "filename": "tzdata-2026e-h5d301ff_0.conda",
+      "subdir": "noarch",
+      "sha256": "2b7ca858879f183ce2dcc65b300f48a0133d5430550f35b23d80d405a0788dbf",
+      "size": 119208
+    },
+    {
+      "filename": "_openmp_mutex-4.5-8_kmp_llvm.conda",
+      "subdir": "linux-64",
+      "sha256": "b8de006376660eb12c7fc40803c97e1480bf4bc1253f0d59694b12f81b52fe14",
+      "size": 8050
+    },
+    {
+      "filename": "zstd-1.5.7-hb78ec9c_7.conda",
+      "subdir": "linux-64",
+      "sha256": "47d682b9f6d6ec9eb1a6e6c3e75ea6273e899e78fb7fc59f81d39745009fbc60",
+      "size": 601301
+    },
+    {
+      "filename": "ld_impl_linux-64-2.46.1-default_hbd61a6d_103.conda",
+      "subdir": "linux-64",
+      "sha256": "901649b1edbe841fd4ee7e2d491a05184ed540eb01cdae506872f344babc1d28",
+      "size": 742109
+    },
+    {
+      "filename": "libgcc-16.2.0-ha9f2e26_7.conda",
+      "subdir": "linux-64",
+      "sha256": "e031634c3a928f9594eba868bc46ef5230d6571a364a0c63215b06c4563bfcea",
+      "size": 1058444
+    },
+    {
+      "filename": "bzip2-1.0.8-hda65f42_10.conda",
+      "subdir": "linux-64",
+      "sha256": "1a0d382c515ebf55f8ee1f38c8b81bc95af5c2acc42ad53b66bc5df932032f96",
+      "size": 257808
+    },
+    {
+      "filename": "libexpat-2.11.0-hd2095e1_0.conda",
+      "subdir": "linux-64",
+      "sha256": "f81a13d80aa62aa6cba1ab54cce5262eea4f2a05979a0c35d0fe979f0ea94600",
+      "size": 83976
+    },
+    {
+      "filename": "libffi-3.7.0-h81df57d_1.conda",
+      "subdir": "linux-64",
+      "sha256": "c8c7583ef063bc3c430f1d48298e5ad24f796a35c22ed5b14183325825a61106",
+      "size": 68004
+    },
+    {
+      "filename": "libgfortran5-16.2.0-h6b99dfc_7.conda",
+      "subdir": "linux-64",
+      "sha256": "04dbab12c925b92977bb835dd2f5eda413607afa79f95a554e5a04b07a380322",
+      "size": 2528180
+    },
+    {
+      "filename": "liblzma-5.8.5-h7cc23a3_0.conda",
+      "subdir": "linux-64",
+      "sha256": "1c8eed71afb44eb91bb021853327bf9ae32d42087cb099a2af129000b1cebabb",
+      "size": 115804
+    },
+    {
+      "filename": "libnsl-2.0.1-hb9d3cd8_1.conda",
+      "subdir": "linux-64",
+      "sha256": "927fe72b054277cde6cb82597d0fcf6baf127dcbce2e0a9d8925a68f1265eef5",
+      "size": 33731
+    },
+    {
+      "filename": "libpython-3.12.16-ha57cdbe_0_cpython.conda",
+      "subdir": "linux-64",
+      "sha256": "71126cad347dfd1be645b1207baa3729e64f055edb5f785dadeb84872480a015",
+      "size": 8763999
+    },
+    {
+      "filename": "libsqlite-3.54.1-h0737f62_101.conda",
+      "subdir": "linux-64",
+      "sha256": "c294029f893d05286f1061bbab85b820f1eea73dd859af4bcc619197bcc34810",
+      "size": 980491
+    },
+    {
+      "filename": "libstdcxx-16.2.0-h934c35e_7.conda",
+      "subdir": "linux-64",
+      "sha256": "fa7018298629fc429971fffd6ecba3d27a7b02e4e890d6a93ea01ffebe8cb745",
+      "size": 6615436
+    },
+    {
+      "filename": "libuuid-2.42.4-hcfc3c73_1.conda",
+      "subdir": "linux-64",
+      "sha256": "0e2e8f2daa9306e67f046e31092d637431d8cf0a26c407ab22401d108c2d4631",
+      "size": 36134
+    },
+    {
+      "filename": "libuv-1.52.1-h280c20c_1.conda",
+      "subdir": "linux-64",
+      "sha256": "67761d0206f84140047a367eaf9befe03a7e157a29ee25aee0047b40801cc6b6",
+      "size": 420040
+    },
+    {
+      "filename": "libxcrypt-4.4.38-h280c20c_0.conda",
+      "subdir": "linux-64",
+      "sha256": "f7e9292dd219a6435bbb1223da9586c3e70d66d169c5a92f08db3f2127df04e9",
+      "size": 101957
+    },
+    {
+      "filename": "ncurses-6.6-hdb14827_1.conda",
+      "subdir": "linux-64",
+      "sha256": "5d46557214ed184381dafe835b7c94a474a1c3b307a08a250b1ea4779b44ffb3",
+      "size": 911196
+    },
+    {
+      "filename": "openssl-3.6.5-h781a0a9_0.conda",
+      "subdir": "linux-64",
+      "sha256": "9c1533f1cf784f0e250919c0c9762d0b0e6bc727a79290ffb7cea1ceca1d038c",
+      "size": 3195299
+    },
+    {
+      "filename": "tk-8.6.13-noxft_h1df4ec4_4.conda",
+      "subdir": "linux-64",
+      "sha256": "a1a241d172c1ccab067ba245206dd048bc3c2d1b84504b53c9468e99adfc16a1",
+      "size": 3566806
+    },
+    {
+      "filename": "gmp-6.3.0-hfd2156b_3.conda",
+      "subdir": "linux-64",
+      "sha256": "f36c336efc874f346a53a9011f67e997f9faac505562cc18c13b6d399cfe61c7",
+      "size": 493498
+    },
+    {
+      "filename": "libabseil-20250127.1-cxx17_hbbce691_0.conda",
+      "subdir": "linux-64",
+      "sha256": "65d5ca837c3ee67b9d769125c21dc857194d7f6181bb0e7bd98ae58597b457d0",
+      "size": 1325007
+    },
+    {
+      "filename": "libgfortran-16.2.0-h69a702a_7.conda",
+      "subdir": "linux-64",
+      "sha256": "9682ae4dd11487e10b904b3cb3ab6379cad25233d45fdfdf90d54349df244494",
+      "size": 28571
+    },
+    {
+      "filename": "readline-8.3-hd6e31c0_1.conda",
+      "subdir": "linux-64",
+      "sha256": "01b3fe073a66e321970d09e04b388708f8cbdca5cdfbfcb7c9eeb470ad10383d",
+      "size": 348899
+    },
+    {
+      "filename": "sleef-3.9.0-h8b5b50b_1.conda",
+      "subdir": "linux-64",
+      "sha256": "9c2b40e5d2888c2ebd26e70fbe5a7a4ce4d4949d335207a5b9b5a3b57fa0ac60",
+      "size": 1953634
+    },
+    {
+      "filename": "libopenblas-0.3.34-pthreads_hf13c14d_2.conda",
+      "subdir": "linux-64",
+      "sha256": "69a722751e14eab2eb3bfdcb9acb1187afbd962b0c49b48d829341e0f6787f60",
+      "size": 6845411
+    },
+    {
+      "filename": "libprotobuf-5.29.3-h7460b1f_3.conda",
+      "subdir": "linux-64",
+      "sha256": "14450a1cd316fe639dd0a5e040f6f31c374537141b7b931bf8afbfd5a04d9843",
+      "size": 3558270
+    },
+    {
+      "filename": "mpfr-4.2.2-ha2cb11d_1.conda",
+      "subdir": "linux-64",
+      "sha256": "0be79ef2ee536e0c5d3ddb4a52bbae9f26d08560623299f33db2f4c4a17c525a",
+      "size": 730409
+    },
+    {
+      "filename": "python-3.12.16-h5f976f7_0_cpython.conda",
+      "subdir": "linux-64",
+      "sha256": "a40188b47c3995bc42a33820be4d780af5c11cc295409413fb925549f0abfe92",
+      "size": 22997826
+    },
+    {
+      "filename": "cpython-3.12.16-py312hd8ed1ab_0.conda",
+      "subdir": "noarch",
+      "sha256": "a42d8eb23bf9ac1c70355875b336605bd264d1167cb7174f4510da392b417da7",
+      "size": 47307
+    },
+    {
+      "filename": "filelock-4.3.3-pyh5ded981_0.conda",
+      "subdir": "noarch",
+      "sha256": "1436e38db743e437e0dd4960bac035fce9c27a9894a91b7b00c36ad76cc1772c",
+      "size": 188120
+    },
+    {
+      "filename": "fsspec-2026.9.0-pyhd8ed1ab_0.conda",
+      "subdir": "noarch",
+      "sha256": "7d17272012e7479ba58f8a72b522d3e88e6837a04a111a278ff417aa82364255",
+      "size": 163722
+    },
+    {
+      "filename": "libblas-3.11.0-12_h4a7cf45_openblas.conda",
+      "subdir": "linux-64",
+      "sha256": "6a6263c3d4a484dbac4ae7a8191be5f868c0574bbc7faa42b258bb59dc6d5fa2",
+      "size": 18102
+    },
+    {
+      "filename": "markupsafe-3.0.4-py312h8b7ec3f_5.conda",
+      "subdir": "linux-64",
+      "sha256": "6650189cba459ffcedb93c9789667edf91db682d44173ee9f513cd5e5b9815e9",
+      "size": 27697
+    },
+    {
+      "filename": "mpc-1.4.1-ha2cb11d_0.conda",
+      "subdir": "linux-64",
+      "sha256": "ab81712f560a055277a23435b17c113e4aa8b2b15d31042dbc959e236cc5c528",
+      "size": 101262
+    },
+    {
+      "filename": "mpmath-1.4.1-pyhd8ed1ab_0.conda",
+      "subdir": "noarch",
+      "sha256": "5bbf2f8179ec43d34d67ca8e4989d216c1bdb4b749fe6cb40e86ebf88c1b5300",
+      "size": 464918
+    },
+    {
+      "filename": "networkx-3.7-pyhc364b38_0.conda",
+      "subdir": "noarch",
+      "sha256": "9458e13767779d5db48c035ba27a1af843fde5187d34c17b60076e18835e8637",
+      "size": 1642541
+    },
+    {
+      "filename": "packaging-26.4-pyhc364b38_0.conda",
+      "subdir": "noarch",
+      "sha256": "168392f26ecbcf0156efa425ac730d19466ccffad55b15cb90b7f19683b18a31",
+      "size": 123480
+    },
+    {
+      "filename": "pybind11-global-3.1.0-pyh648e204_0.conda",
+      "subdir": "noarch",
+      "sha256": "684d30c86f505916b44f205b8f5a153b1779df462233ce380b39f777d82126aa",
+      "size": 247376
+    },
+    {
+      "filename": "setuptools-75.8.2-pyhff2d567_0.conda",
+      "subdir": "noarch",
+      "sha256": "91d664ace7c22e787775069418daa9f232ee8bafdd0a6a080a5ed2395a6fa6b2",
+      "size": 777736
+    },
+    {
+      "filename": "typing_extensions-4.16.0-pyhcf101f3_0.conda",
+      "subdir": "noarch",
+      "sha256": "2d888f90af0686044882c74193ec80a90ec1943145d94a7b1b048958acda1848",
+      "size": 52631
+    },
+    {
+      "filename": "gmpy2-2.3.2-py312h04c1168_2.conda",
+      "subdir": "linux-64",
+      "sha256": "c7408824fe768301b07c08637fb3bdcfb2d66d13e249bab5e141db6865d03c41",
+      "size": 327093
+    },
+    {
+      "filename": "jinja2-3.1.6-pyhcf101f3_1.conda",
+      "subdir": "noarch",
+      "sha256": "fc9ca7348a4f25fed2079f2153ecdcf5f9cf2a0bc36c4172420ca09e1849df7b",
+      "size": 120685
+    },
+    {
+      "filename": "libcblas-3.11.0-12_h0358290_openblas.conda",
+      "subdir": "linux-64",
+      "sha256": "8ea7d98b71e1200e2e4141c1813d6950e6acc917d220bbf54058390d252460f8",
+      "size": 18098
+    },
+    {
+      "filename": "liblapack-3.11.0-12_h47877c9_openblas.conda",
+      "subdir": "linux-64",
+      "sha256": "f048e68a22fbdd927b8a7e007c3da19c6f1d2c08a9e4f6065af68f463c369f19",
+      "size": 18085
+    },
+    {
+      "filename": "pybind11-3.1.0-pyh293190f_0.conda",
+      "subdir": "noarch",
+      "sha256": "54ea7a186ccf7ef2c98d3cc29c1c68ddffff0d74bc3321ebb22a56e91e1c3aa9",
+      "size": 254992
+    },
+    {
+      "filename": "typing-extensions-4.16.0-h69aa097_0.conda",
+      "subdir": "noarch",
+      "sha256": "b141933ece3518f6d7b75dfb59451e2f26b405a44c18e2518a83e9a02e09315c",
+      "size": 94080
+    },
+    {
+      "filename": "wheel-0.48.0-pyhd8ed1ab_0.conda",
+      "subdir": "noarch",
+      "sha256": "ba64b29b6d418024cb565081a1799262cb2780d2534ff4c14f76aa858c4286cd",
+      "size": 34528
+    },
+    {
+      "filename": "libtorch-2.6.0-cpu_generic_h60a9f50_4.conda",
+      "subdir": "linux-64",
+      "sha256": "25c1d0cebbabc6fec2b05abba780aebc6f2124ecfefff8b2bb1668e8e19ceed3",
+      "size": 54446457
+    },
+    {
+      "filename": "numpy-2.5.5-py312he827f4e_1.conda",
+      "subdir": "linux-64",
+      "sha256": "f5009554174a930b57d0637f3e8805362cfe35fa2b25efdcae2cba260fc66b87",
+      "size": 9256813
+    },
+    {
+      "filename": "optree-0.20.0-py312ha5105d2_3.conda",
+      "subdir": "linux-64",
+      "sha256": "74b1ba61ed9cbdd1ba73ed008154782f0eef35cb576ac559bd05bfd319d02db7",
+      "size": 578307
+    },
+    {
+      "filename": "pip-26.3-pyh8b19718_0.conda",
+      "subdir": "noarch",
+      "sha256": "68d3c505781e41f572ede83be762512082bfbbd8972e785bae146b20e0174a70",
+      "size": 1133599
+    },
+    {
+      "filename": "sympy-1.14.0-pyh2585a3b_106.conda",
+      "subdir": "noarch",
+      "sha256": "1c8057e6875eba958aa8b3c1a072dc9a75d013f209c26fd8125a5ebd3abbec0c",
+      "size": 4661767
+    },
+    {
+      "filename": "pytorch-2.6.0-cpu_generic_py312_he264d8d_4.conda",
+      "subdir": "linux-64",
+      "sha256": "4c6425495c5b137db8b9b2dd2ed3c938bfcd2949fc08049618836d222fea8ebc",
+      "size": 28249746
+    },
+    {
+      "filename": "ribofunc-v0-0.0.0-0.conda",
+      "subdir": "noarch",
+      "sha256": "6a8051f7d568dfd394e1fa7b2ccc2041d4ffe9d8cf96295381f3e5635f90a5e8",
+      "size": 2880292
+    }
+  ]
+}
